@@ -11,7 +11,7 @@
 打开终端，粘贴以下命令：
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/wenbinvibe/battery-monitor/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/winbenvibe/battery-monitor/main/install.sh | bash
 ```
 
 安装完成后会弹出确认窗口，无需任何额外操作。
